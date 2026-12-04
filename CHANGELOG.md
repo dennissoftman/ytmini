@@ -4,6 +4,13 @@ Entries after 0.2.0 are written by
 [release-please](https://github.com/googleapis/release-please) from
 Conventional Commits. Earlier versions were summarised by hand.
 
+## [0.5.3](https://github.com/dennissoftman/ytmini/compare/v0.5.2...v0.5.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump the cargo group with 3 updates ([#12](https://github.com/dennissoftman/ytmini/issues/12)) ([7e506c8](https://github.com/dennissoftman/ytmini/commit/7e506c8c943ddd8f47f8fd73366f5231d9837c07))
+
 ## [0.5.2](https://github.com/dennissoftman/ytmini/compare/v0.5.1...v0.5.2) (2026-11-27)
 
 
