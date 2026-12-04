@@ -135,7 +135,7 @@ jobs:
 
       - name: Keep as run artifact (dry run)
         if: ${{ inputs.dry_run }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: macos
           path: dist/ytmini-*-macos-arm64.zip
@@ -200,7 +200,7 @@ jobs:
 
       - name: Keep as run artifact (dry run)
         if: ${{ inputs.dry_run }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: windows
           path: |
@@ -242,7 +242,7 @@ jobs:
 
       - name: Keep as run artifact (dry run)
         if: ${{ inputs.dry_run }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: linux
           path: |
