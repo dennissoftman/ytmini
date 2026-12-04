@@ -43,7 +43,7 @@ mod imp {
             let ctx = ctx.clone();
             // Called from the OS event thread; wake the app so `logic` runs even
             // while the window is hidden.
-            MenuEvent::set_event_handler(Some(move |e: MenuEvent| {
+            MenuEvent::set_event_handler(Some(std::sync::Arc::new(move |e: MenuEvent| {
                 let ev = if e.id == show_id {
                     TrayEvent::Show
                 } else if e.id == pp_id {
@@ -55,7 +55,7 @@ mod imp {
                 };
                 let _ = tx.send(ev);
                 ctx.request_repaint();
-            }));
+            })));
             let (rgba, size) = icon_rgba();
             let icon = Icon::from_rgba(rgba, size, size).map_err(|e| e.to_string())?;
             let builder = TrayIconBuilder::new();
